@@ -9,17 +9,15 @@ I am a Scrum Master and Agile Coach, not a developer. These files come from runn
 ## The idea in one picture
 
 ```mermaid
-flowchart LR
-  A[Human sets the priority] --> B[Clear request]
-  B --> C[Agent checks the request<br/>against the real code]
+flowchart TD
+  A[Human sets the priority<br/>and writes a clear request] --> C[Agent checks the request<br/>against the real code]
   C --> D[Agent prepares the change]
-  D --> E[Automatic tests]
-  E --> F[Independent review agent]
-  F --> G{Risk level}
+  D --> E[Automatic tests, then<br/>an independent review agent]
+  E --> G{Risk level}
   G -->|Low| H[Owner approves]
-  G -->|Medium| I[Extra tests, then the owner]
+  G -->|Medium| I[Extra tests,<br/>then the owner]
   G -->|High| J[Senior expert]
-  H --> K[Release: always a human decision]
+  H --> K[Release: always<br/>a human decision]
   I --> K
   J --> K
 ```
